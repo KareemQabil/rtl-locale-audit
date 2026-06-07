@@ -1,0 +1,20 @@
+{
+  "name": "rtl-locale-audit",
+  "version": "0.1.0",
+  "description": "CLI for comparing Arabic and English locale files and surfacing missing keys or placeholder drift.",
+  "type": "module",
+  "bin": {
+    "rtl-locale-audit": "./bin/rtl-locale-audit.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "i18n",
+    "rtl",
+    "arabic",
+    "locale",
+    "audit"
+  ],
+  "license": "MIT"
+}

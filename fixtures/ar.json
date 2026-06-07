@@ -1,0 +1,6 @@
+{
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "مرحبا {{name}}"
+  }
+}
